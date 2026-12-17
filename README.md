@@ -6,6 +6,10 @@ M.E. · College of Engineering Guindy (CEG), Anna University · Class of ’25
 I ship products that people actually use and practice DSA every single day.  
 Open to **Bangalore · Hyderabad · Remote**
 
+<p align="center">
+  <img src="https://gitshine.com/card/sairambn?theme=dark" alt="GitHub stats" />
+</p>
+
 ---
 
 ### What I’ve shipped
