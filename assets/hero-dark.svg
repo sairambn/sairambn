@@ -76,7 +76,7 @@
     <g transform="translate(556, 72)">
       <rect x="0" y="0" width="138" height="58" rx="10" fill="#11151b" stroke="#222936" stroke-width="1"/>
       <text x="14" y="21" class="mono" font-size="9.5" fill="#636e7e" letter-spacing="0.8">CONTRIBUTIONS</text>
-      <text x="14" y="46" class="sans" font-size="22" font-weight="700" fill="#f4f6f8" letter-spacing="-0.5">1,004</text>
+      <text x="14" y="46" class="sans" font-size="22" font-weight="700" fill="#f4f6f8" letter-spacing="-0.5">1,005</text>
 
       <rect x="152" y="0" width="138" height="58" rx="10" fill="#11151b" stroke="#222936" stroke-width="1"/>
       <text x="166" y="21" class="mono" font-size="9.5" fill="#636e7e" letter-spacing="0.8">NEETCODE 250</text>
