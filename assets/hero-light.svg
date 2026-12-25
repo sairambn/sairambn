@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" role="img" aria-label="Sairam BN — Software Engineer, Full Stack and DSA">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .dot { animation: pulse 2.4s ease-in-out infinite; }
+    </style>
+    <linearGradient id="fade-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fafafa" stop-opacity="0.96"/>
+      <stop offset="55%" stop-color="#fafafa" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fafafa" stop-opacity="0.88"/>
+    </linearGradient>
+    <clipPath id="card-clip-light">
+      <rect x="0.5" y="0.5" width="879" height="219" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <rect width="880" height="220" fill="#fafafa"/>
+    <line x1="40" y1="0" x2="40" y2="220" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="80" y1="0" x2="80" y2="220" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="120" y1="0" x2="120" y2="220" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="160" y1="0" x2="160" y2="220" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="200" y1="0" x2="200" y2="220" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="240" y1="0" x2="240" y2="220" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="280" y1="0" x2="280" y2="220" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="320" y1="0" x2="320" y2="220" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="360" y1="0" x2="360" y2="220" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="400" y1="0" x2="400" y2="220" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="440" y1="0" x2="440" y2="220" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="480" y1="0" x2="480" y2="220" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="520" y1="0" x2="520" y2="220" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="560" y1="0" x2="560" y2="220" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="600" y1="0" x2="600" y2="220" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="640" y1="0" x2="640" y2="220" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="680" y1="0" x2="680" y2="220" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="720" y1="0" x2="720" y2="220" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="760" y1="0" x2="760" y2="220" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="800" y1="0" x2="800" y2="220" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="840" y1="0" x2="840" y2="220" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="0" y1="40" x2="880" y2="40" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="0" y1="80" x2="880" y2="80" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="0" y1="120" x2="880" y2="120" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="0" y1="160" x2="880" y2="160" stroke="#eef0f4" stroke-width="1"/>
+    <line x1="0" y1="200" x2="880" y2="200" stroke="#eef0f4" stroke-width="1"/>
+    <rect width="880" height="220" fill="url(#fade-light)"/>
+
+    <!-- Top accent rail -->
+    <rect x="0" y="0" width="880" height="3" fill="#18181b" opacity="0.9"/>
+
+    <!-- Status pill -->
+    <rect x="34" y="28" width="248" height="24" rx="12" fill="#f4f4f5" stroke="#d4d4d8" stroke-width="1"/>
+    <circle cx="49" cy="40" r="3.5" fill="#059669" class="dot"/>
+    <text x="61" y="44" class="mono" font-size="10.5" font-weight="600" fill="#0f172a" letter-spacing="0.4">OPEN TO SDE · BLR / HYD / REMOTE</text>
+
+    <!-- Coordinates -->
+    <text x="846" y="44" class="mono" font-size="10" fill="#64748b" text-anchor="end" letter-spacing="0.6">13.0109° N, 80.2354° E · CHENNAI</text>
+
+    <!-- Name -->
+    <text x="34" y="109" class="sans" font-size="48" font-weight="800" fill="#0f172a" letter-spacing="-1.6">Sairam BN</text>
+
+    <!-- Role line -->
+    <text x="34" y="139" class="sans" font-size="16" font-weight="500" fill="#475569">Software Engineer · Full Stack · DSA · Asst. Prof (AI &amp; ML)</text>
+
+    <!-- Credential line -->
+    <text x="34" y="164" class="mono" font-size="11.5" fill="#64748b">M.E. Computer Software Engineering · CEG, Anna University '25</text>
+
+    <!-- Footer subtle update -->
+    <text x="34" y="196" class="mono" font-size="10" fill="#64748b" letter-spacing="0.5">SYNCED DEC 25, 2026 · GITHUB.COM/SAIRAMBN</text>
+
+    <!-- Right-side 2x2 live metric tiles -->
+    <g transform="translate(556, 72)">
+      <rect x="0" y="0" width="138" height="58" rx="10" fill="#ffffff" stroke="#e2e5ea" stroke-width="1"/>
+      <text x="14" y="21" class="mono" font-size="9.5" fill="#64748b" letter-spacing="0.8">CONTRIBUTIONS</text>
+      <text x="14" y="46" class="sans" font-size="22" font-weight="700" fill="#0f172a" letter-spacing="-0.5">1,003</text>
+
+      <rect x="152" y="0" width="138" height="58" rx="10" fill="#ffffff" stroke="#e2e5ea" stroke-width="1"/>
+      <text x="166" y="21" class="mono" font-size="9.5" fill="#64748b" letter-spacing="0.8">NEETCODE 250</text>
+      <text x="166" y="46" class="sans" font-size="22" font-weight="700" fill="#0f172a" letter-spacing="-0.5">56/250</text>
+
+      <rect x="0" y="70" width="138" height="58" rx="10" fill="#ffffff" stroke="#e2e5ea" stroke-width="1"/>
+      <text x="14" y="91" class="mono" font-size="9.5" fill="#64748b" letter-spacing="0.8">PUBLIC REPOS</text>
+      <text x="14" y="116" class="sans" font-size="22" font-weight="700" fill="#0f172a" letter-spacing="-0.5">13</text>
+
+      <rect x="152" y="70" width="138" height="58" rx="10" fill="#ffffff" stroke="#e2e5ea" stroke-width="1"/>
+      <text x="166" y="91" class="mono" font-size="9.5" fill="#64748b" letter-spacing="0.8">STARS EARNED</text>
+      <text x="166" y="116" class="sans" font-size="22" font-weight="700" fill="#0f172a" letter-spacing="-0.5">17</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="879" height="219" rx="14" fill="none" stroke="#e2e5ea" stroke-width="1"/>
+</svg>
