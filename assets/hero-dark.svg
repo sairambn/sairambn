@@ -70,21 +70,21 @@
     <text x="34" y="164" class="mono" font-size="11.5" fill="#636e7e">M.E. Computer Software Engineering · CEG, Anna University '25</text>
 
     <!-- Footer subtle update -->
-    <text x="34" y="196" class="mono" font-size="10" fill="#636e7e" letter-spacing="0.5">SYNCED DEC 25, 2026 · GITHUB.COM/SAIRAMBN</text>
+    <text x="34" y="196" class="mono" font-size="10" fill="#636e7e" letter-spacing="0.5">SYNCED DEC 27, 2026 · GITHUB.COM/SAIRAMBN</text>
 
     <!-- Right-side 2x2 live metric tiles -->
     <g transform="translate(556, 72)">
       <rect x="0" y="0" width="138" height="58" rx="10" fill="#11151b" stroke="#222936" stroke-width="1"/>
       <text x="14" y="21" class="mono" font-size="9.5" fill="#636e7e" letter-spacing="0.8">CONTRIBUTIONS</text>
-      <text x="14" y="46" class="sans" font-size="22" font-weight="700" fill="#f4f6f8" letter-spacing="-0.5">1,005</text>
+      <text x="14" y="46" class="sans" font-size="22" font-weight="700" fill="#f4f6f8" letter-spacing="-0.5">2,001</text>
 
       <rect x="152" y="0" width="138" height="58" rx="10" fill="#11151b" stroke="#222936" stroke-width="1"/>
       <text x="166" y="21" class="mono" font-size="9.5" fill="#636e7e" letter-spacing="0.8">NEETCODE 250</text>
-      <text x="166" y="46" class="sans" font-size="22" font-weight="700" fill="#f4f6f8" letter-spacing="-0.5">56/250</text>
+      <text x="166" y="46" class="sans" font-size="22" font-weight="700" fill="#f4f6f8" letter-spacing="-0.5">250/250</text>
 
       <rect x="0" y="70" width="138" height="58" rx="10" fill="#11151b" stroke="#222936" stroke-width="1"/>
       <text x="14" y="91" class="mono" font-size="9.5" fill="#636e7e" letter-spacing="0.8">PUBLIC REPOS</text>
-      <text x="14" y="116" class="sans" font-size="22" font-weight="700" fill="#f4f6f8" letter-spacing="-0.5">13</text>
+      <text x="14" y="116" class="sans" font-size="22" font-weight="700" fill="#f4f6f8" letter-spacing="-0.5">14</text>
 
       <rect x="152" y="70" width="138" height="58" rx="10" fill="#11151b" stroke="#222936" stroke-width="1"/>
       <text x="166" y="91" class="mono" font-size="9.5" fill="#636e7e" letter-spacing="0.8">STARS EARNED</text>
